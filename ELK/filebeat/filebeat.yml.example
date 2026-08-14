@@ -1,0 +1,8 @@
+# Exemple de configuration à adapter à votre environnement.
+# Le projet utilise Filebeat pour transmettre les journaux à Logstash.
+
+output.logstash:
+  hosts: ["localhost:5044"]
+
+# Ajouter ici la configuration de collecte du journal Suricata
+# (notamment eve.json) selon votre installation.

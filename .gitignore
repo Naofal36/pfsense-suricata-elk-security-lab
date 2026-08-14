@@ -1,0 +1,22 @@
+# Secrets / credentials
+*.key
+*.pem
+*.crt
+.env
+.env.*
+secrets/
+credentials/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+eve.json
+
+# Temporary files
+*.tmp
+*.swp
